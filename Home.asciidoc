@@ -1,0 +1,4 @@
+## DynamicQuery
+ 
+> 此项目主要是将一个`DynamicQuery`对象转换成可执行的**lambda**表达式
+
